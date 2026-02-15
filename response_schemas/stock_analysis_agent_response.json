@@ -1,0 +1,46 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "69919c8a36f33f6ee22dbeca",
+  "description": "Researches portfolio stocks using web search, analyzes price movements, news sentiment, and market trends, then composes and sends a comprehensive morning briefing email via Gmail.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_date": "string",
+    "market_overview": "string",
+    "stocks_analyzed": [
+      {
+        "ticker": "string",
+        "company_name": "string",
+        "current_price": "string",
+        "price_change": "string",
+        "sentiment": "string",
+        "key_news": "string",
+        "analyst_rating": "string",
+        "recommendation": "string"
+      }
+    ],
+    "executive_summary": "string",
+    "email_sent": "boolean",
+    "email_recipient": "string"
+  },
+  "example_response": {
+    "analysis_date": "sample string",
+    "market_overview": "sample string",
+    "stocks_analyzed": [
+      {
+        "ticker": "sample string",
+        "company_name": "sample string",
+        "current_price": "sample string",
+        "price_change": "sample string",
+        "sentiment": "sample string",
+        "key_news": "sample string",
+        "analyst_rating": "sample string",
+        "recommendation": "sample string"
+      }
+    ],
+    "executive_summary": "sample string",
+    "email_sent": false,
+    "email_recipient": "sample string"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "69919c8a36f33f6ee22dbeca",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_schedule": true,
+  "schedule_id": "69919c91399dfadeac3763a9",
+  "cron_expression": "0 7 * * *",
+  "timezone": "America/New_York",
+  "schema": {
+    "analysis_date": "string",
+    "market_overview": "string",
+    "stocks_analyzed": "array of objects with: ticker, company_name, current_price, price_change, sentiment, key_news, analyst_rating, recommendation",
+    "executive_summary": "string",
+    "email_sent": "boolean",
+    "email_recipient": "string"
+  }
+}

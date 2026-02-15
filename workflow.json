@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Scheduler Trigger",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "stock_analysis_agent",
+      "type": "Agent",
+      "label": "Stock Analysis Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Email Delivery",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "stock_analysis_agent"
+    },
+    {
+      "source": "stock_analysis_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": {
+    "stock_analysis_agent": {
+      "id": "69919c8a36f33f6ee22dbeca",
+      "name": "Stock Analysis Agent",
+      "type": "single",
+      "model": "sonar-reasoning-pro",
+      "provider": "perplexity"
+    }
+  }
+}

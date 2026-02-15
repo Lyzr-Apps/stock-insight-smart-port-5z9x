@@ -1,0 +1,25 @@
+{
+  "agents": {
+    "stock_analysis_agent": {
+      "agent_id": "69919c8a36f33f6ee22dbeca",
+      "name": "Stock Analysis Agent",
+      "status": "created",
+      "has_schedule": true,
+      "schedule_id": "69919c91399dfadeac3763a9",
+      "cron_expression": "0 7 * * *",
+      "timezone": "America/New_York"
+    }
+  },
+  "schedules": {
+    "stock_analysis_schedule": {
+      "schedule_id": "69919c91399dfadeac3763a9",
+      "agent_id": "69919c8a36f33f6ee22dbeca",
+      "cron_expression": "0 7 * * *",
+      "timezone": "America/New_York",
+      "message": "Analyze the following portfolio stocks and send the morning briefing email: AAPL, GOOGL, MSFT, AMZN, TSLA. Send the analysis to the configured email address.",
+      "is_active": true,
+      "next_run_time": "2026-02-15T07:00:00-05:00"
+    }
+  },
+  "workflow_created": true
+}
